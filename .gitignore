@@ -1,0 +1,8 @@
+
+*.ipynb
+results.txt
+run.log
+data/
+*.pt
+*.zst
+__pycache__/
